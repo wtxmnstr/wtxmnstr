@@ -21,7 +21,7 @@
 
 <img src="assets/header.svg" width="520" alt="Wtxmnstr animated terminal header">
 
-**Offensive Security · Pentesting · Linux · Python**
+**Offensive Security · Linux · Python**
 
 <br>
 
