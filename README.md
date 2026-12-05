@@ -19,7 +19,7 @@
 
 <div align="center">
 
-<p align="center"><img src="assets/header.svg" width="520" alt="Wtxmnstr animated terminal header">
+<p align="center"><img src="assets/header.svg" width="520" height="auto"/></p>
 
 **Offensive Security · Linux · Python**
 
