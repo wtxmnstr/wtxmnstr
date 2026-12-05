@@ -1,0 +1,42 @@
+<svg width="600" height="110" viewBox="0 0 600 110"
+     xmlns="http://www.w3.org/2000/svg">
+
+  <rect width="600" height="110" fill="#0d1117"/>
+
+  <style>
+    .terminal {
+      font-family: monospace;
+      font-size: 48px;
+      font-weight: bold;
+      fill: #4ade80;
+    }
+
+    .cursor {
+      fill: #4ade80;
+      animation: blink 0.8s steps(2, start) infinite;
+    }
+
+    @keyframes blink {
+      to { visibility: hidden; }
+    }
+  </style>
+
+  <text x="30" y="65" class="terminal">
+    <tspan>
+      Wtxmnstr
+      <animate attributeName="opacity"
+               values="0;1;1"
+               keyTimes="0;0.8;1"
+               dur="3s"
+               repeatCount="indefinite"/>
+    </tspan>
+  </text>
+
+  <rect x="260" y="27" width="25" height="48" class="cursor">
+    <animate attributeName="x"
+             values="30;285;285;30"
+             keyTimes="0;0.7;0.85;1"
+             dur="3s"
+             repeatCount="indefinite"/>
+  </rect>
+</svg>
