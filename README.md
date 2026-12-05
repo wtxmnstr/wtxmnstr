@@ -19,7 +19,7 @@
 
 <div align="center">
 
-<img src="assets/header.svg" width="520" alt="Wtxmnstr animated terminal header">
+<p align="center"><img src="assets/header.svg" width="520" alt="Wtxmnstr animated terminal header">
 
 **Offensive Security · Linux · Python**
 
@@ -37,9 +37,6 @@
 
 Exploring offensive security, web applications and vulnerability research. Interested in how systems work and where their security boundaries break.
 
-## ⚡Focus
-
-OFFENSIVE SECURITY · WEB PENTESTING · RECON · LINUX · PYTHON
 
 
 <h2 align="center">⚙️ TOOLKIT & TECHNOLOGIES</h2>
