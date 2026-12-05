@@ -23,8 +23,6 @@
 
 **Offensive Security · Pentesting · Linux · Python**
 
-<sub>Exploring attack surfaces, discovering vulnerabilities and understanding how systems can be compromised.</sub>
-
 <br>
 
 ![Pentesting](https://img.shields.io/badge/PENTESTING-0d1117?style=flat-square&logo=kalilinux&logoColor=557C94)
@@ -39,9 +37,10 @@
 
 Exploring offensive security, web applications and vulnerability research. Interested in how systems work and where their security boundaries break.
 
-⚡ Focus
+## ⚡Focus
 
 OFFENSIVE SECURITY · WEB PENTESTING · RECON · LINUX · PYTHON
+
 
 <h2 align="center">⚙️ TOOLKIT & TECHNOLOGIES</h2>
 
