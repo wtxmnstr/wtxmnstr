@@ -82,11 +82,3 @@ Exploring offensive security, web applications and vulnerability research. Inter
 </tr>
 </table>
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
-
-</div>
-
-
-github activity
-<div align="center"><img height="165" src="https://github-readme-stats.vercel.app/api?username=wtxmnstr&show_icons=true&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=c9d1d9&icon_color=a78bfa&ring_color=22c55e&include_all_commits=true" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=solyanka&layout=compact&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=c9d1d9" alt="Top languages" /></div>
