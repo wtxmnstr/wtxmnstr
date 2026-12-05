@@ -2,20 +2,7 @@
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 <p align="center"><img src="https://github.com/user-attachments/assets/dd75d173-8a96-4e74-b279-a8aa6c374bce" width="100%" height="auto"/></p>
 
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/wtxmnstr/wtxmnstr/output/github-snake-dark.svg"
-  />
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/wtxmnstr/wtxmnstr/output/github-snake.svg"
-  />
-  <img
-    alt="github contribution snake"
-    src="https://raw.githubusercontent.com/wtxmnstr/wtxmnstr/output/github-snake.svg"
-  />
-</picture>
+
 
 <div align="center">
 
@@ -30,15 +17,6 @@
 ![Exploitation](https://img.shields.io/badge/EXPLOITATION-0d1117?style=flat-square&logo=burpsuite&logoColor=FF6633)
 
 </div>
-
-## Обо мне/About me
-
-Изучаю наступательную безопасность, исследую веб-приложения и ищу уязвимости. Интересуюсь тем, как устроены системы и где заканчиваются границы их безопасности.
-
-Exploring offensive security, web applications and vulnerability research. Interested in how systems work and where their security boundaries break.
-
-
-
 <h2 align="center">⚙️ TOOLKIT & TECHNOLOGIES</h2>
 
 <p align="center">
@@ -81,4 +59,25 @@ Exploring offensive security, web applications and vulnerability research. Inter
 </td>
 </tr>
 </table>
+
+## Обо мне/About me
+
+Изучаю наступательную безопасность, исследую веб-приложения и ищу уязвимости. Интересуюсь тем, как устроены системы и где заканчиваются границы их безопасности.
+
+Exploring offensive security, web applications and vulnerability research. Interested in how systems work and where their security boundaries break.
+
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/wtxmnstr/wtxmnstr/output/github-snake-dark.svg"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/wtxmnstr/wtxmnstr/output/github-snake.svg"
+  />
+  <img
+    alt="github contribution snake"
+    src="https://raw.githubusercontent.com/wtxmnstr/wtxmnstr/output/github-snake.svg"
+  />
+</picture>
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
