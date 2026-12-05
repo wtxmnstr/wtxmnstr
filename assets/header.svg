@@ -21,7 +21,7 @@
     }
   </style>
 
-  <text x="30" y="65" class="terminal">
+  <text x="300" y="55" text-anchor="middle" dominant-baseline="central" class="terminal">
     <tspan>
       Wtxmnstr
       <animate attributeName="opacity"
@@ -32,9 +32,9 @@
     </tspan>
   </text>
 
-  <rect x="260" y="27" width="25" height="48" class="cursor">
+  <rect x="420" y="31" width="25" height="48" class="cursor">
     <animate attributeName="x"
-             values="30;285;285;30"
+             values="180;420;420;180"
              keyTimes="0;0.7;0.85;1"
              dur="3s"
              repeatCount="indefinite"/>
